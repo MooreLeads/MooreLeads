@@ -14,9 +14,16 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --navy: #1a2e4a; --blue: #2563eb; --blue-dark: #1d4ed8;
-      --orange: #f97316; --orange-dark: #ea6c0a; --gray: #f8fafc;
-      --text: #1e293b; --muted: #64748b; --white: #ffffff; --radius: 12px;
+      --navy:   #1a2e4a;
+      --blue:   #2563eb;
+      --blue-dark: #1d4ed8;
+      --orange: #f97316;
+      --orange-dark: #ea6c0a;
+      --gray:   #f8fafc;
+      --text:   #1e293b;
+      --muted:  #64748b;
+      --white:  #ffffff;
+      --radius: 12px;
     }
 
     body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); line-height: 1.6; }
@@ -32,7 +39,7 @@
     .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; line-height: 1.15; max-width: 700px; margin: 0 auto 20px; letter-spacing: -0.5px; }
     .hero h1 span { color: var(--orange); }
     .hero p { font-size: 1.1rem; opacity: 0.85; max-width: 520px; margin: 0 auto 36px; }
-    .hero-cta { display: inline-block; color: rgba(255,255,255,0.7); font-size: 0.95rem; font-weight: 500; text-decoration: none; cursor: default; pointer-events: none; }
+    .hero-cta { display: inline-block; color: var(--orange); font-size: 0.95rem; font-weight: 600; text-decoration: none; cursor: default; pointer-events: none; }
     .hero-sub { margin-top: 14px; font-size: 0.85rem; opacity: 0.6; }
 
     .trust-bar { background: var(--gray); border-bottom: 1px solid #e2e8f0; padding: 18px 24px; display: flex; justify-content: center; gap: 32px; flex-wrap: wrap; }
