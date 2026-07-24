@@ -11,6 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
+    html { scroll-behavior: smooth; }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
@@ -33,7 +34,6 @@
       line-height: 1.6;
     }
 
-    /* ── HEADER ─────────────────────────────────── */
     header {
       background: var(--navy);
       padding: 18px 24px;
@@ -58,7 +58,6 @@
       opacity: 0.9;
     }
 
-    /* ── HERO ───────────────────────────────────── */
     .hero {
       background: linear-gradient(135deg, var(--navy) 0%, #243f63 100%);
       color: var(--white);
@@ -128,7 +127,6 @@
       opacity: 0.6;
     }
 
-    /* ── TRUST BAR ──────────────────────────────── */
     .trust-bar {
       background: var(--gray);
       border-bottom: 1px solid #e2e8f0;
@@ -150,7 +148,6 @@
 
     .trust-item .icon { font-size: 1.1rem; }
 
-    /* ── SECTION SHARED ─────────────────────────── */
     section { padding: 64px 24px; }
     .container { max-width: 960px; margin: 0 auto; }
     .section-label {
@@ -175,10 +172,7 @@
       margin-bottom: 40px;
     }
 
-    /* ── HOW IT WORKS ───────────────────────────── */
-    .steps {
-      background: var(--white);
-    }
+    .steps { background: var(--white); }
 
     .steps-grid {
       display: grid;
@@ -207,7 +201,6 @@
     .step-card h3 { font-size: 1rem; font-weight: 700; margin-bottom: 8px; }
     .step-card p  { font-size: 0.9rem; color: var(--muted); line-height: 1.5; }
 
-    /* ── FORM SECTION ───────────────────────────── */
     .form-section {
       background: linear-gradient(135deg, #f0f7ff 0%, #e8f0fe 100%);
       border-top: 1px solid #dbeafe;
@@ -241,7 +234,6 @@
       margin-top: 1px;
     }
 
-    /* Form card */
     .form-card {
       background: var(--white);
       border-radius: var(--radius);
@@ -250,17 +242,8 @@
       border: 1px solid #e2e8f0;
     }
 
-    .form-card h3 {
-      font-size: 1.15rem;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-
-    .form-card p {
-      font-size: 0.85rem;
-      color: var(--muted);
-      margin-bottom: 24px;
-    }
+    .form-card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 6px; }
+    .form-card p  { font-size: 0.85rem; color: var(--muted); margin-bottom: 24px; }
 
     .form-group { margin-bottom: 16px; }
 
@@ -316,7 +299,6 @@
       margin-top: 12px;
     }
 
-    /* Success message */
     .success-msg {
       display: none;
       text-align: center;
@@ -335,7 +317,6 @@
     .success-msg h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 8px; }
     .success-msg p  { font-size: 0.9rem; color: var(--muted); }
 
-    /* ── WHY US ─────────────────────────────────── */
     .why-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -355,7 +336,6 @@
     .why-card h3 { font-size: 1rem; font-weight: 700; margin-bottom: 8px; }
     .why-card p  { font-size: 0.875rem; color: var(--muted); line-height: 1.5; }
 
-    /* ── FOOTER ─────────────────────────────────── */
     footer {
       background: var(--navy);
       color: rgba(255,255,255,0.6);
@@ -370,22 +350,19 @@
 </head>
 <body>
 
-<!-- ── HEADER ──────────────────────────────────────── -->
 <header>
   <div class="logo">PG County <span>Roofing</span> <span style="font-size:0.65rem; font-weight:500; opacity:0.6; letter-spacing:0.5px;">by Moore Leads</span></div>
   <div class="header-phone">Serving Prince George's County, MD</div>
 </header>
 
-<!-- ── HERO ────────────────────────────────────────── -->
 <section class="hero">
   <div class="hero-badge">🏠 Prince George's County, Maryland</div>
   <h1>Get a Free Roofing Quote<br>from a <span>Trusted Local Contractor</span></h1>
   <p>Fill out the quick form below and a licensed local roofer will contact you — usually within 24 hours. No pressure, no obligation.</p>
-  <a href="#get-quote" class="hero-cta">Get My Free Quote →</a>
+  <a href="#get-quote" class="hero-cta">Get My Free Quote ↓</a>
   <p class="hero-sub">Takes less than 60 seconds · 100% free · No spam ever</p>
 </section>
 
-<!-- ── TRUST BAR ────────────────────────────────────── -->
 <div class="trust-bar">
   <div class="trust-item"><span class="icon">✅</span> Licensed & Insured Contractors</div>
   <div class="trust-item"><span class="icon">⚡</span> Response Within 24 Hours</div>
@@ -393,7 +370,6 @@
   <div class="trust-item"><span class="icon">💰</span> 100% Free — No Obligation</div>
 </div>
 
-<!-- ── HOW IT WORKS ─────────────────────────────────── -->
 <section class="steps">
   <div class="container">
     <div class="section-label">Simple Process</div>
@@ -419,12 +395,10 @@
   </div>
 </section>
 
-<!-- ── FORM ─────────────────────────────────────────── -->
 <section class="form-section" id="get-quote">
   <div class="container">
     <div class="form-wrap">
 
-      <!-- Left copy -->
       <div class="form-left">
         <div class="section-label">Free Quote</div>
         <h2>Is Your Roof Ready for Whatever Comes Next?</h2>
@@ -438,14 +412,11 @@
         </ul>
       </div>
 
-      <!-- Form card -->
       <div class="form-card" id="form-card">
-
         <h3>Request Your Free Quote</h3>
         <p>Fill this out and a local roofer will be in touch within 24 hours.</p>
 
         <form id="lead-form" action="https://api.web3forms.com/submit" method="POST">
-
           <input type="hidden" name="access_key" value="f0582061-6c06-4cdb-9844-c0e2f59206cc" />
           <input type="hidden" name="subject" value="New Roofing Lead - PG County" />
           <input type="hidden" name="source" value="MooreLeads Website - PG County" />
@@ -491,20 +462,17 @@
           <p class="form-disclaimer">🔒 Your info is private. We never sell your data or spam you.</p>
         </form>
 
-        <!-- Success message (shown after submit) -->
         <div class="success-msg" id="success-msg">
           <div class="check-circle">✅</div>
           <h3>You're all set!</h3>
           <p>A local roofing contractor in Prince George's County will reach out to you within 24 hours to schedule your free inspection.</p>
-          <p style="margin-top:12px;">Have questions in the meantime? Email us at <a href="mailto:mooreleadspg@gmail.com">mooreleadspg@gmail.com</a></p>
+          <p style="margin-top:12px;">Have questions? Email us at <a href="mailto:mooreleadspg@gmail.com">mooreleadspg@gmail.com</a></p>
         </div>
-
-      </div><!-- /form-card -->
-    </div><!-- /form-wrap -->
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- ── WHY MOORE LEADS ───────────────────────────────── -->
 <section>
   <div class="container">
     <div class="section-label">Why Us</div>
@@ -535,7 +503,6 @@
   </div>
 </section>
 
-<!-- ── FOOTER ────────────────────────────────────────── -->
 <footer>
   <p><strong>PG County Roofing</strong> · Serving Prince George's County, Maryland</p>
   <p style="margin-top: 8px;">Questions? Email <a href="mailto:mooreleadspg@gmail.com">mooreleadspg@gmail.com</a></p>
@@ -548,7 +515,6 @@
 
   form.addEventListener('submit', async function(e) {
     e.preventDefault();
-
     const btn = form.querySelector('.submit-btn');
     btn.textContent = 'Sending…';
     btn.disabled = true;
